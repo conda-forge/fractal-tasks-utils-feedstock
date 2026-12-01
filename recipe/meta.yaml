@@ -1,5 +1,5 @@
 {% set python_min = "3.11" %}
-{% set version = "0.2.0" %}
+{% set version = "0.3.0" %}
 
 package:
   name: fractal-tasks-utils
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/f/fractal-tasks-utils/fractal_tasks_utils-{{ version }}.tar.gz
-  sha256: 9ee8c775599f5658e4ae4825372f767ac3a50fafd62ed76e76b9dd202d789495
+  sha256: 40eab201bdb912b2d21a842a5a3019b91247f7f7092bff3b213ef781159b4714
 
 build:
   noarch: python
